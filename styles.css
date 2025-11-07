@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f7f6;
+  color: #333;
+}
+.profile-box {
+width: 600px;
+margin: 40px auto;
+  background-color: #d9dfbf;
+  border: 3px solid #292a28;
+  padding: 40px;
+  display: flex; /* use flexbox for layout */
+  align-items: center; /* vertically align items */
+  }
+
+        .profile-box img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* make the image circular */
+            margin-right: 20px; /* space between image and text */
+        }
+
+        .profile-info {
+            flex: 1;
+            text-align: left;
+        }
+
+        .profile-info h2 {
+            margin: 0;
+        }
+
+        .profile-info p {
+            margin: 5px 0;
+        }
+
+        .links {
+            margin-top: 10px;
+        }
+
+        .links a {
+            text-decoration: none;
+            color: black;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+/* Section Style */
+.section {
+  border: 3px solid rgb(39, 42, 35);
+  background-color: #d2dab5;
+  width: 45%;               /* reduced width for sections */
+  margin: 30px auto;        /* centers each big box */
+  padding: 30px;
+  text-align: center;
+  border-radius: 2px;
+}
+
+.schools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.school-box {
+  border: 3px solid black;
+  padding: 15px;
+  background-color: rgb(143, 207, 25);
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #020407;
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  header,
+  .section {
+    width: 90%;  /* expand slightly on smaller screens */
+  }
+
+  .header-container {
+    flex-direction: column;
+  }
+
+  .photo {
+    margin-bottom: 10px;
+  }
+
+  .schools-grid {
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  }
+}
